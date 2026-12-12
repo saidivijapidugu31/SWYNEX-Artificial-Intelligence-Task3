@@ -1,0 +1,4 @@
+Validation executed locally against the supplied synthetic practice dataset.
+Source rows: 525 | Valid dates: 513 | Invalid dates: 12 | Missing unit_price: 10
+North manual check: sales dashboard=187040.00, manual=187040.00; gross profit dashboard=68224.58, manual=68224.58
+Note: Task 02 comparison could not be completed because Task 02 output/reference totals were not included in the uploaded materials.

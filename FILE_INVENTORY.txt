@@ -1,0 +1,6 @@
+Retail KPI Dashboard Task 03 submission package
+
+outputs/: interactive HTML dashboard, Excel dashboard, cleaned CSV, KPI reconciliation CSV
+evidence/: validation cases and observed results
+input_originals/: unmodified supplied input files and reference PDFs
+README.md: setup, assumptions, KPI definitions, limitations, and workflow
